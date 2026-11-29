@@ -14,6 +14,7 @@ price = list(price)
 z=0
 for i in price:
     if i==',':
+    
         price.pop(z)
     price=price
     z+=1
@@ -24,8 +25,7 @@ for j in price:
     pricee+=j
     
         
-pricee=int(pricee)  
-print("shir")          
+pricee=int(pricee)         
 print(pricee//10)
 
 
